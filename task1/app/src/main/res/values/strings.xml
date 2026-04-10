@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Task1</string>
+    <string name="health_calculator">Kalkulator zdrowia</string>
+    <string name="intro_image">grafika wprowadzająca</string>
+    <string name="main_subtitle">Wybierz funkcję aplikacji</string>
+    <string name="bmi_calculator">Kalkulator BMI</string>
+    <string name="calories_calculator">Kalkulator kalorii</string>
+
+    <string name="bmi_title">Kalkulator BMI</string>
+    <string name="weight_hint">Podaj wagę (kg)</string>
+    <string name="height_hint">Podaj wzrost (cm)</string>
+    <string name="calculate_bmi">Oblicz BMI</string>
+    <string name="bmi_result_label">Wynik BMI:</string>
+    <string name="bmi_interpretation_label">Interpretacja:</string>
+    <string name="bmi_result_format">Wynik BMI: %1$s</string>
+    <string name="bmi_interpretation_format">Interpretacja: %1$s</string>
+    <string name="bmi_underweight">Niedowaga</string>
+    <string name="bmi_normal">Waga prawidłowa</string>
+    <string name="bmi_overweight">Nadwaga</string>
+    <string name="bmi_obesity">Otyłość</string>
+
+    <string name="calories_title">Kalkulator kalorii</string>
+    <string name="gender_male">Mężczyzna</string>
+    <string name="gender_female">Kobieta</string>
+    <string name="age_hint">Podaj wiek</string>
+    <string name="calculate_calories">Oblicz zapotrzebowanie</string>
+    <string name="calories_result_label">Dzienne zapotrzebowanie:</string>
+    <string name="calories_result_format">Dzienne zapotrzebowanie: %1$s kcal</string>
+    <string name="back_to_home">Powrót do strony głównej</string>
+
+    <string name="toast_select_gender">Wybierz płeć</string>
+    <string name="toast_fill_all_fields">Uzupełnij wszystkie pola</string>
+    <string name="toast_enter_valid_values">Podaj poprawne wartości</string>
+</resources>

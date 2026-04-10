@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activity_levels">
+        <item>Brak aktywności</item>
+        <item>Lekka aktywność</item>
+        <item>Średnia aktywność</item>
+        <item>Duża aktywność</item>
+        <item>Bardzo duża aktywność</item>
+    </string-array>
+</resources>
