@@ -14,10 +14,6 @@
     <string name="bmi_interpretation_label">Interpretacja:</string>
     <string name="bmi_result_format">Wynik BMI: %1$s</string>
     <string name="bmi_interpretation_format">Interpretacja: %1$s</string>
-    <string name="bmi_underweight">Niedowaga</string>
-    <string name="bmi_normal">Waga prawidłowa</string>
-    <string name="bmi_overweight">Nadwaga</string>
-    <string name="bmi_obesity">Otyłość</string>
 
     <string name="calories_title">Kalkulator kalorii</string>
     <string name="gender_male">Mężczyzna</string>
@@ -31,4 +27,12 @@
     <string name="toast_select_gender">Wybierz płeć</string>
     <string name="toast_fill_all_fields">Uzupełnij wszystkie pola</string>
     <string name="toast_enter_valid_values">Podaj poprawne wartości</string>
+
+    <string name="bmi_history">Historia BMI</string>
+    <string name="bmi_history_title">Historia BMI</string>
+    <string name="bmi_history_subtitle">Przykładowe pomiary – ostatnie 7 tygodni</string>
+
+    <string name="shopping_list">Lista zakupów</string>
+    <string name="shopping_list_title">Lista zakupów</string>
+    <string name="shopping_list_subtitle">Składniki na owsiankę z owocami</string>
 </resources>

@@ -1,0 +1,78 @@
+  bash arg: -p
+  bash arg: com.mikeshaggy.task1
+  bash arg: -v
+  bash arg: 500
+:Monkey: seed=1779078398298 count=500
+:AllowPackage: com.mikeshaggy.task1
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Event percentages:
+//   0: 15.0%
+//   1: 10.0%
+//   2: 2.0%
+//   3: 15.0%
+//   4: -0.0%
+//   5: -0.0%
+//   6: 25.0%
+//   7: 15.0%
+//   8: 2.0%
+//   9: 2.0%
+//   10: 1.0%
+//   11: 13.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.mikeshaggy.task1/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.mikeshaggy.task1/.MainActivity } in package com.mikeshaggy.task1
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,2.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,0.0)
+    //[calendar_time:2026-05-15 22:42:09.855  system_uptime:1222457]
+    // Sending event #100
+    //[calendar_time:2026-05-15 22:42:09.857  system_uptime:1222457]
+    // Sending event #100
+    // Allowing start of Intent { cmp=com.mikeshaggy.task1/.BmiHistoryActivity } in package com.mikeshaggy.task1
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.mikeshaggy.task1/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.mikeshaggy.task1/.MainActivity } in package com.mikeshaggy.task1
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+    // activityResuming(com.mikeshaggy.task1)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,2.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+    // Allowing start of Intent { cmp=com.mikeshaggy.task1/.BmiActivity } in package com.mikeshaggy.task1
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.mikeshaggy.task1/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.mikeshaggy.task1/.MainActivity } in package com.mikeshaggy.task1
+    //[calendar_time:2026-05-15 22:42:11.693  system_uptime:1224294]
+    // Sending event #200
+    //[calendar_time:2026-05-15 22:42:11.693  system_uptime:1224294]
+    // Sending event #200
+    // Rejecting start of Intent { act=android.settings.SETTINGS cmp=com.android.settings/.homepage.SettingsHomepageActivity } in package com.android.settings
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.mikeshaggy.task1/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.mikeshaggy.task1/.MainActivity } in package com.mikeshaggy.task1
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.mikeshaggy.task1/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.mikeshaggy.task1/.MainActivity } in package com.mikeshaggy.task1
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-4.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+    // Rejecting start of Intent { act=android.intent.action.EDIT dat=content://media/... typ=image/png cmp=com.google.android.markup/.AnnotateActivity } in package com.google.android.markup
+    //[calendar_time:2026-05-15 22:42:12.232  system_uptime:1224832]
+    // Sending event #300
+    //[calendar_time:2026-05-15 22:42:12.235  system_uptime:1224835]
+    // Sending event #300
+    // Rejecting start of Intent { act=android.intent.action.CALL_BUTTON cmp=com.google.android.dialer/com.android.dialer.main.impl.MainActivity } in package com.google.android.dialer
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-5.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,4.0)
+    //[calendar_time:2026-05-15 22:42:12.839  system_uptime:1225439]
+    // Sending event #400
+    //[calendar_time:2026-05-15 22:42:12.839  system_uptime:1225439]
+    // Sending event #400
+    // Rejecting start of Intent { act=android.speech.action.WEB_SEARCH cmp=com.google.android.googlequicksearchbox/com.google.android.voicesearch.handsfree.HandsFreeActivity } in package com.google.android.googlequicksearchbox
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,1.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-4.0)
+Events injected: 500
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=0 trackballs=0 flips=0 rotations=0
+## Network stats: elapsed time=4399ms (0ms mobile, 0ms wifi, 4399ms not connected)
+// Monkey finished

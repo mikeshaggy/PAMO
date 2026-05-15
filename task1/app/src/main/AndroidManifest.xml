@@ -17,6 +17,12 @@
         <activity
             android:name=".BmiActivity"
             android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".BmiHistoryActivity"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".ShoppingListActivity"
+            android:parentActivityName=".MainActivity" />
         <activity android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

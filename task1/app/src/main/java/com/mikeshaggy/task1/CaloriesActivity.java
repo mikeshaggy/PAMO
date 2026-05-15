@@ -83,35 +83,12 @@ public class CaloriesActivity extends AppCompatActivity {
             return;
         }
 
-        double bmr;
-
-        if (rbMale.isChecked()) {
-            bmr = 66.47 + (13.75 * weight) + (5.003 * height) - (6.755 * age);
-        } else {
-            bmr = 655.1 + (9.563 * weight) + (1.850 * height) - (4.676 * age);
-        }
-
-        double activityFactor = getActivityFactor(spinnerActivity.getSelectedItemPosition());
-        double calories = bmr * activityFactor;
+        double bmr = CaloriesCalculator.calculateBmr(
+                rbMale.isChecked(), age, weight, height);
+        double calories = CaloriesCalculator.applyActivityFactor(
+                bmr, spinnerActivity.getSelectedItemPosition());
         String caloriesValue = String.format(Locale.US, "%.2f", calories);
 
         tvCaloriesResult.setText(getString(R.string.calories_result_format, caloriesValue));
-    }
-
-    private double getActivityFactor(int position) {
-        switch (position) {
-            case 0:
-                return 1.2;
-            case 1:
-                return 1.375;
-            case 2:
-                return 1.55;
-            case 3:
-                return 1.725;
-            case 4:
-                return 1.9;
-            default:
-                return 1.2;
-        }
     }
 }

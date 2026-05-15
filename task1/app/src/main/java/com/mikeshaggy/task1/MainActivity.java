@@ -10,6 +10,8 @@ public class MainActivity extends AppCompatActivity {
 
     Button btnBmi;
     Button btnCalories;
+    Button btnBmiHistory;
+    Button btnShopping;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,11 +24,19 @@ public class MainActivity extends AppCompatActivity {
 
         btnBmi = findViewById(R.id.btnBmi);
         btnCalories = findViewById(R.id.btnCalories);
+        btnBmiHistory = findViewById(R.id.btnBmiHistory);
+        btnShopping = findViewById(R.id.btnShopping);
 
         btnBmi.setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, BmiActivity.class)));
 
         btnCalories.setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, CaloriesActivity.class)));
+
+        btnBmiHistory.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, BmiHistoryActivity.class)));
+
+        btnShopping.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, ShoppingListActivity.class)));
     }
 }

@@ -59,23 +59,10 @@ public class BmiActivity extends AppCompatActivity {
             return;
         }
 
-        double heightM = heightCm / 100.0;
-        double bmi = weight / (heightM * heightM);
+        double bmi = BmiCalculator.calculate(weight, heightCm);
         String bmiValue = String.format(Locale.US, "%.2f", bmi);
 
         tvBmiResult.setText(getString(R.string.bmi_result_format, bmiValue));
-        tvBmiInterpretation.setText(getString(R.string.bmi_interpretation_format, getBmiInterpretation(bmi)));
-    }
-
-    private String getBmiInterpretation(double bmi) {
-        if (bmi < 18.5) {
-            return getString(R.string.bmi_underweight);
-        } else if (bmi < 25) {
-            return getString(R.string.bmi_normal);
-        } else if (bmi < 30) {
-            return getString(R.string.bmi_overweight);
-        } else {
-            return getString(R.string.bmi_obesity);
-        }
+        tvBmiInterpretation.setText(getString(R.string.bmi_interpretation_format, BmiCalculator.interpret(bmi)));
     }
 }
